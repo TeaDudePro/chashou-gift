@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЧАШОУ × CYBERTEA — Новогодняя коллекция 2026/27 · Год Огненной Козы</title>
+  <meta name="description" content="Подарите не просто чай. Подарите момент. Новогодняя коллекция премиального чая и посуды от ЧАШОУ × CYBERTEA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0807;
+      --bg-elevated: #14110f;
+      --bg-card: #1a1513;
+      --gold: #d4af37;
+      --gold-soft: #e8d5a3;
+      --gold-dim: #8a7340;
+      --crimson: #9b1b1f;
+      --crimson-deep: #6b1215;
+      --text: #f5f0e6;
+      --text-muted: #b8a99a;
+      --border: rgba(212, 175, 55, 0.25);
+      --radius: 2px;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Manrope', system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-weight: 400;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; display: block; height: auto; }
+    a { color: var(--gold-soft); text-decoration: none; transition: color 0.2s; }
+    a:hover { color: var(--gold); }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(10, 8, 7, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 0;
+      gap: 1rem;
+    }
+    .brand {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      color: var(--text);
+    }
+    .brand span { color: var(--gold); }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .nav a {
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .nav a:hover { color: var(--gold); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.6rem;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      background: transparent;
+      color: var(--text);
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #c9a227, #e8d5a3 50%, #b8941f);
+      color: #0a0807;
+      border-color: var(--gold);
+    }
+    .btn-gold:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+    .btn-outline {
+      border-color: var(--gold-dim);
+      color: var(--gold-soft);
+    }
+    .btn-outline:hover {
+      border-color: var(--gold);
+      background: rgba(212, 175, 55, 0.08);
+    }
+    .btn-crimson {
+      background: var(--crimson);
+      border-color: var(--crimson);
+      color: #fff;
+    }
+    .btn-crimson:hover {
+      background: #b32025;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 88vh;
+      display: flex;
+      align-items: flex-end;
+      padding: 4rem 0 5rem;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 30%;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(10, 8, 7, 0.97) 0%,
+        rgba(10, 8, 7, 0.75) 35%,
+        rgba(10, 8, 7, 0.35) 70%,
+        rgba(10, 8, 7, 0.2) 100%
+      );
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 640px;
+    }
+    .kicker {
+      font-size: 0.75rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      line-height: 1.12;
+      margin-bottom: 1.25rem;
+      color: var(--text);
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--gold-soft);
+    }
+    .hero-lead {
+      font-size: 1.15rem;
+      font-weight: 300;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+      max-width: 42ch;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    /* Pillars */
+    .pillars {
+      padding: 4.5rem 0;
+      border-top: 1px solid var(--border);
+    }
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      text-align: center;
+    }
+    .pillar-title {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      color: var(--gold-soft);
+      margin-bottom: 0.5rem;
+    }
+    .pillar-text {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      font-weight: 300;
+    }
+
+    /* Section heads */
+    .section {
+      padding: 5rem 0;
+    }
+    .section-head {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .section-head .kicker { margin-bottom: 0.6rem; }
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(1.9rem, 3.5vw, 2.6rem);
+      margin-bottom: 0.75rem;
+    }
+    .section-head p {
+      color: var(--text-muted);
+      max-width: 48ch;
+      margin: 0 auto;
+      font-weight: 300;
+    }
+
+    /* Catalog */
+    .sets {
+      display: grid;
+      gap: 3.5rem;
+    }
+    .set-card {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 2.5rem;
+      align-items: start;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      padding: 1.25rem;
+    }
+    .set-visual {
+      position: relative;
+      background: #0d0b0a;
+      overflow: hidden;
+    }
+    .set-visual img {
+      width: 100%;
+      aspect-ratio: 5/4;
+      object-fit: cover;
+    }
+    .set-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(10, 8, 7, 0.85);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.7rem;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .set-info h3 {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      font-weight: 500;
+      margin-bottom: 0.4rem;
+    }
+    .set-tagline {
+      color: var(--gold-soft);
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+    .set-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.25rem;
+      font-weight: 300;
+    }
+    .set-list {
+      list-style: none;
+      margin-bottom: 1.5rem;
+    }
+    .set-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.45rem 0;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.12);
+      font-size: 0.9rem;
+    }
+    .set-list li span:last-child {
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .tea-details-trigger {
+      display: flex;
+      width: 100%;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: inherit;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+    .tea-details-trigger span:last-child {
+      color: var(--gold-soft);
+      white-space: nowrap;
+      transition: color .2s;
+    }
+    .tea-details-trigger:hover span:first-child { color: var(--gold-soft); }
+    .tea-details-trigger:hover span:last-child { color: var(--gold); }
+
+    /* Tea composition modal */
+    .tea-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      background: rgba(0, 0, 0, .78);
+      backdrop-filter: blur(7px);
+    }
+    .tea-modal.is-open { display: flex; }
+    .tea-modal-panel {
+      position: relative;
+      width: min(560px, 100%);
+      max-height: min(82vh, 760px);
+      overflow-y: auto;
+      padding: clamp(1.4rem, 4vw, 2.2rem);
+      background: linear-gradient(145deg, #1c1713, #100d0b);
+      border: 1px solid var(--gold-dim);
+      box-shadow: 0 24px 80px rgba(0,0,0,.55);
+    }
+    .tea-modal-kicker {
+      margin-bottom: .35rem;
+      color: var(--gold);
+      font-size: .68rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .tea-modal h2 {
+      padding-right: 2rem;
+      margin-bottom: .45rem;
+      color: var(--text);
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 5vw, 2.35rem);
+      font-weight: 400;
+      line-height: 1.15;
+    }
+    .tea-modal-intro { margin-bottom: 1.25rem; color: var(--text-muted); font-size: .88rem; }
+    .tea-modal-list { list-style: none; border-top: 1px solid var(--border); }
+    .tea-modal-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: .72rem 0;
+      border-bottom: 1px solid rgba(212,175,55,.14);
+      color: var(--text);
+      font-size: .9rem;
+    }
+    .tea-modal-list li span:last-child { flex: 0 0 auto; color: var(--gold-soft); white-space: nowrap; }
+    .tea-modal-total {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 1rem;
+      color: var(--gold-soft);
+      font-size: .9rem;
+      font-weight: 600;
+    }
+    .tea-modal-close {
+      position: absolute;
+      top: .8rem;
+      right: .9rem;
+      width: 2.4rem;
+      height: 2.4rem;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--gold-soft);
+      font-size: 1.4rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .tea-modal-close:hover { border-color: var(--gold); color: var(--gold); }
+    body.modal-open { overflow: hidden; }
+    @media (max-width: 520px) {
+      .tea-modal { padding: .65rem; }
+      .tea-modal-panel { padding: 1.35rem 1.1rem; }
+      .tea-modal-list li { font-size: .82rem; }
+    }
+    .set-price {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      color: var(--gold);
+      margin-bottom: 1.25rem;
+    }
+    .set-price small {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-family: var(--font-sans);
+      font-weight: 400;
+    }
+    .variant-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+    .variant-btn {
+      padding: 0.7rem 0.8rem;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.2s;
+    }
+    .variant-btn:hover,
+    .variant-btn.active {
+      border-color: var(--gold);
+      color: var(--text);
+      background: rgba(212, 175, 55, 0.08);
+    }
+    .variant-btn strong {
+      display: block;
+      color: var(--gold-soft);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 0.2rem;
+    }
+
+    /* Order form */
+    .order-section {
+      background: var(--bg-elevated);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .order-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    .order-intro h2 {
+      font-family: var(--font-serif);
+      font-size: 2.1rem;
+      margin-bottom: 0.75rem;
+    }
+    .order-intro p {
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      font-weight: 300;
+    }
+    .order-points {
+      list-style: none;
+    }
+    .order-points li {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 0.85rem;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+    .order-points li::before {
+      content: "◆";
+      color: var(--gold);
+      font-size: 0.7rem;
+      margin-top: 0.3rem;
+    }
+    .form-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 1.75rem;
+    }
+    .form-group {
+      margin-bottom: 1.15rem;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.4rem;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.75rem 0.9rem;
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+    }
+    .form-group textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+    .form-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 1rem;
+      line-height: 1.5;
+    }
+    .form-success {
+      display: none;
+      padding: 1rem;
+      background: rgba(155, 27, 31, 0.15);
+      border: 1px solid var(--crimson);
+      margin-top: 1rem;
+      font-size: 0.9rem;
+    }
+    .form-success.visible { display: block; }
+
+    /* Contact / TG */
+    .contact-bar {
+      padding: 3.5rem 0;
+      text-align: center;
+    }
+    .contact-bar h3 {
+      font-family: var(--font-serif);
+      font-size: 1.7rem;
+      margin-bottom: 0.5rem;
+    }
+    .contact-bar p {
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      font-weight: 300;
+    }
+
+    /* Footer */
+    footer {
+      padding: 2.5rem 0;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+    .footer-brand {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.5rem;
+    }
+    .footer-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .set-card,
+      .order-grid {
+        grid-template-columns: 1fr;
+      }
+      .pillars-grid {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+      }
+      .nav .hide-sm { display: none; }
+      .hero { min-height: 78vh; }
+    }
+    @media (max-width: 520px) {
+      .form-row { grid-template-columns: 1fr; }
+      .variant-switch { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="brand">ЧАШОУ <span>×</span> CYBERTEA</div>
+      <nav class="nav">
+        <a href="#sets" class="hide-sm">Наборы</a>
+        <a href="#order" class="hide-sm">Заказать</a>
+        <a href="https://t.me/YOUR_BOT" class="btn btn-outline" target="_blank" rel="noopener" id="tg-header">Написать нам</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="images/hero-goat.png" alt="Роскошное чаепитие. Год Огненной Козы" width="1600" height="900">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <p class="kicker">Новогодняя коллекция 2026 / 27</p>
+      <h1>Год <em>Огненной Козы</em>.<br>Подарите момент.</h1>
+      <p class="hero-lead">Не просто чай — состояние, ритуал и эстетика. Премиальные сорта и посуда в подарочной упаковке.</p>
+      <div class="hero-actions">
+        <a href="#sets" class="btn btn-gold">Смотреть наборы</a>
+        <a href="https://t.me/YOUR_BOT" class="btn btn-outline" target="_blank" rel="noopener" id="tg-hero">Написать нам в Telegram</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pillars">
+    <div class="container pillars-grid">
+      <div>
+        <div class="pillar-title">Наслаждение</div>
+        <p class="pillar-text">Эксклюзивные сорта, отобранные мастерами и проверенные временем.</p>
+      </div>
+      <div>
+        <div class="pillar-title">Состояние</div>
+        <p class="pillar-text">Чай как способ войти в нужный ритм — от глубокой медитации до ясности.</p>
+      </div>
+      <div>
+        <div class="pillar-title">Процесс</div>
+        <p class="pillar-text">Красивая посуда и ритуал заваривания. Полный опыт с первой минуты.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sets">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Два набора</p>
+        <h2>Выберите подарок</h2>
+        <p>Лучший чай · Стильная посуда · Подарочная упаковка</p>
+      </div>
+
+      <div class="sets">
+        <!-- SET 1 -->
+        <article class="set-card" id="set1">
+          <div class="set-visual">
+            <img src="images/set1-10teas.png" alt="Коллекция 10 видов элитного чая" width="800" height="640">
+          </div>
+          <div class="set-info">
+            <h3>Многогранность</h3>
+            <p class="set-tagline">10 видов элитного чая</p>
+            <p class="set-desc">Чистый опыт для истинных ценителей. Палитра вкусов — от глубоких медитативных до ярких тонизирующих. Каждый день — новое состояние.</p>
+            <ul class="set-list">
+              <li><button class="tea-details-trigger" type="button" onclick="openTeaDetails('ten')" aria-haspopup="dialog"><span>10 эксклюзивных сортов</span><span>Состав и вес ↗</span></button></li>
+              <li><span>Отборный чай</span><span>✓</span></li>
+              <li><span>Подарочная упаковка</span><span>✓</span></li>
+              <li><span>Открытка</span><span>✓</span></li>
+            </ul>
+            <div class="set-price"> 5 000 ₽ </div>
+            <button class="btn btn-gold" type="button" onclick="selectSet('set1')">Заказать этот набор</button>
+          </div>
+        </article>
+
+        <!-- SET 2 -->
+        <article class="set-card" id="set2">
+          <div class="set-visual">
+            <img src="images/set2-gaiwan.png" alt="Посуда + 8 видов чая" id="set2-img" width="800" height="640">
+          </div>
+          <div class="set-info">
+            <h3>Ритуал / Динамика</h3>
+            <p class="set-tagline">Посуда + 8 видов отборного чая</p>
+            <p class="set-desc">Полностью автономный подарок. Откройте — и сразу погружайтесь в процесс. Два варианта посуды на выбор.</p>
+
+            <div class="variant-switch" role="group" aria-label="Вариант посуды">
+              <button type="button" class="variant-btn active" data-variant="gaiwan" onclick="setVariant('gaiwan')">
+                <strong>Вариант 1</strong>
+                Чайник / Гайвань / Изипот + 2 пиалы
+              </button>
+              <button type="button" class="variant-btn" data-variant="thermos" onclick="setVariant('thermos')">
+                <strong>Вариант 2</strong>
+                Термос + 2 пиалы
+              </button>
+            </div>
+
+            <ul class="set-list" id="set2-list">
+              <li><span>Заварочный сосуд (чайник / изипот / гайвань)</span><span>✓</span></li>
+              <li><span>Две керамические пиалы</span><span>✓</span></li>
+              <li><button class="tea-details-trigger" type="button" onclick="openTeaDetails('eight')" aria-haspopup="dialog"><span>8 видов элитного чая</span><span>Состав и вес ↗</span></button></li>
+              <li><span>Подарочная упаковка + открытка</span><span>✓</span></li>
+            </ul>
+            <div class="set-price"> 5 000 ₽ </div>
+            <button class="btn btn-gold" type="button" onclick="selectSet('set2')">Заказать этот набор</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section order-section" id="order">
+    <div class="container order-grid">
+      <div class="order-intro">
+        <p class="kicker">Оформление</p>
+        <h2>Оставьте заявку</h2>
+        <p>Мы свяжемся с вами, подтвердим наличие, подскажем по вкусам и рассчитаем доставку. Можно также сразу написать в Telegram.</p>
+        <ul class="order-points">
+          <li>Лучший чай, проверенный мастерами и временем</li>
+          <li>Посуда в наборе — можно начать ритуал сразу</li>
+          <li>Наслаждение · Состояние · Процесс</li>
+          <li>Корпоративные тиражи и брендирование — по запросу</li>
+        </ul>
+      </div>
+
+      <div class="form-card">
+        <form id="order-form" onsubmit="return submitOrder(event)">
+          <div class="form-group">
+            <label for="set">Набор</label>
+            <select id="set" name="set" required>
+              <option value="set1">Набор 1 — Многогранность (10 чаёв)</option>
+              <option value="set2-gaiwan">Набор 2.1 — чайник / гайвань / изипот + 2 пиалы + 8 чаёв</option>
+              <option value="set2-thermos">Набор 2.2 — Термос + 2 пиалы + 8 чаёв</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="qty">Количество</label>
+              <input type="number" id="qty" name="qty" min="1" max="50" value="1" required>
+            </div>
+            <div class="form-group">
+              <label for="name">Имя</label>
+              <input type="text" id="name" name="name" placeholder="Как к вам обращаться" required minlength="2">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contact">Телефон или Telegram</label>
+            <input type="text" id="contact" name="contact" placeholder="+7… или @username" required minlength="4">
+          </div>
+          <div class="form-group">
+            <label for="note">Комментарий / текст открытки</label>
+            <textarea id="note" name="note" placeholder="Необязательно"></textarea>
+          </div>
+          <div class="form-group" style="display:flex;align-items:flex-start;gap:.65rem">
+            <input type="checkbox" id="consent" required style="width:auto;margin-top:.25rem;accent-color:#d4af37">
+            <label for="consent" style="text-transform:none;letter-spacing:0;font-size:.78rem">Согласен(на) на обработку персональных данных в соответствии с <a href="/privacy.html" target="_blank" rel="noopener">Политикой конфиденциальности</a>.</label>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-gold">Отправить заявку</button>
+            <a href="https://t.me/YOUR_BOT" class="btn btn-crimson" target="_blank" rel="noopener" id="tg-form">Написать в Telegram</a>
+          </div>
+          <p class="form-note">После отправки заявки мы свяжемся с вами в ближайшее время. Можно продублировать заказ в Telegram — так быстрее.</p>
+          <div class="form-success" id="form-success"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-bar">
+    <div class="container">
+      <h3>Есть вопросы?</h3>
+      <p>Подберём вкус, расскажем о сортах, поможем с корпоративным заказом.</p>
+      <a href="https://t.me/YOUR_BOT" class="btn btn-gold" target="_blank" rel="noopener" id="tg-footer">Написать нам в Telegram →</a>
+    </div>
+  </section>
+
+  <div class="tea-modal" id="tea-modal" role="dialog" aria-modal="true" aria-labelledby="tea-modal-title" aria-hidden="true" onclick="if(event.target === this) closeTeaDetails()">
+    <div class="tea-modal-panel">
+      <button class="tea-modal-close" type="button" aria-label="Закрыть окно" onclick="closeTeaDetails()">×</button>
+      <p class="tea-modal-kicker">Состав чайной коллекции</p>
+      <h2 id="tea-modal-title">10 эксклюзивных сортов</h2>
+      <p class="tea-modal-intro" id="tea-modal-intro">Каждый сорт — отдельное знакомство с миром китайского чая.</p>
+      <ul class="tea-modal-list" id="tea-modal-list"></ul>
+      <div class="tea-modal-total"><span>Общий вес чая</span><span id="tea-modal-total">200 г</span></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-brand">ЧАШОУ × CYBERTEA</div>
+      <p class="footer-meta">Новогодняя коллекция 2026/27 · Год Огненной Козы<br>Подарите не просто чай. Подарите момент.</p>
+    </div>
+  </footer>
+
+  <script>
+    // === REPLACE THIS with real bot username, e.g. "chashou_bot" ===
+    const TG_BOT = "TeaGiftsAppBot";
+    // ==============================================================
+
+    function updateTgLinks() {
+      const url = "https://t.me/" + TG_BOT;
+      ["tg-header", "tg-hero", "tg-form", "tg-footer"].forEach(function(id) {
+        const el = document.getElementById(id);
+        if (el) el.href = url;
+      });
+    }
+    updateTgLinks();
+
+    // Referral attribution: links use ?ref=AGENT_CODE. Keep the first referral for 30 days.
+    function getReferralCode() {
+      const params = new URLSearchParams(window.location.search);
+      const incoming = (params.get("ref") || "").trim();
+      const key = "chashow_referral";
+      const expiryKey = "chashow_referral_expiry";
+      if (incoming && /^[a-zA-Z0-9_-]{2,40}$/.test(incoming)) {
+        try {
+          const existing = localStorage.getItem(key);
+          const expiry = Number(localStorage.getItem(expiryKey) || 0);
+          if (!existing || Date.now() > expiry) {
+            localStorage.setItem(key, incoming);
+            localStorage.setItem(expiryKey, String(Date.now() + 30 * 24 * 60 * 60 * 1000));
+          }
+        } catch (e) { /* Continue without persistent referral storage if unavailable. */ }
+      }
+      try {
+        const expiry = Number(localStorage.getItem(expiryKey) || 0);
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key);
+          localStorage.removeItem(expiryKey);
+          return "";
+        }
+        return localStorage.getItem(key) || "";
+      } catch (e) { return incoming; }
+    }
+
+    const referralCode = getReferralCode();
+    // Register the referral visit server-side for analytics. Order attribution is saved separately.
+    const incomingReferral = new URLSearchParams(window.location.search).get("ref");
+    if (incomingReferral && /^[a-zA-Z0-9_-]{2,40}$/.test(incomingReferral)) {
+      fetch("/api/ref-click", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ code: incomingReferral, path: window.location.pathname }) }).catch(function() {});
+    }
+
+    const teaCollections = {
+      ten: {
+        title: "10 эксклюзивных сортов",
+        intro: "Десять разных характеров чая. Каждый сорт — по 20 г.",
+        teas: [
+          ["Да Хун Пао «Сильная обжарка»", 20],
+          ["Белый лунный свет", 20],
+          ["Те Гуань Инь 2025 осень", 20],
+          ["Дикий красный", 20],
+          ["Гунтин россыпь", 20],
+          ["Яблочный шен", 20],
+          ["Ми Лань сян", 20],
+          ["Маофэн 2024", 20],
+          ["Сяо чжун с цветком", 20],
+          ["Дикий белый", 20]
+        ]
+      },
+      eight: {
+        title: "8 видов элитного чая",
+        intro: "Подборка из восьми сортов с разными вкусами и чайными традициями.",
+        teas: [
+          ["Шу пуэр", 25],
+          ["Те Гуань Инь (улун)", 15],
+          ["Лунцзин (зелёный)", 10],
+          ["Да Хун Пао (улун)", 15],
+          ["Юэ Гуан Бай (белый)", 15],
+          ["Фэн Хуан Дань Цун Ми Лань Сян (улун)", 15],
+          ["Цзинь Цзюнь Мэй (красный)", 15],
+          ["Шэн пуэр", 20]
+        ]
+      }
+    };
+
+    let lastTeaTrigger = null;
+    function openTeaDetails(collection) {
+      const data = teaCollections[collection];
+      if (!data) return;
+      lastTeaTrigger = document.activeElement;
+      document.getElementById("tea-modal-title").textContent = data.title;
+      document.getElementById("tea-modal-intro").textContent = data.intro;
+      document.getElementById("tea-modal-list").innerHTML = data.teas.map(function(tea) {
+        return "<li><span>" + tea[0] + "</span><span>" + tea[1] + " г</span></li>";
+      }).join("");
+      const total = data.teas.reduce(function(sum, tea) { return sum + tea[1]; }, 0);
+      document.getElementById("tea-modal-total").textContent = total + " г";
+      const modal = document.getElementById("tea-modal");
+      modal.classList.add("is-open");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("modal-open");
+      modal.querySelector(".tea-modal-close").focus();
+    }
+
+    function closeTeaDetails() {
+      const modal = document.getElementById("tea-modal");
+      if (!modal.classList.contains("is-open")) return;
+      modal.classList.remove("is-open");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("modal-open");
+      if (lastTeaTrigger) lastTeaTrigger.focus();
+    }
+
+    document.addEventListener("keydown", function(event) {
+      if (event.key === "Escape") closeTeaDetails();
+    });
+
+    const set2Data = {
+      gaiwan: {
+        img: "images/set2-gaiwan.png",
+        list: [
+          ["Заварочный сосуд (чайник / изипот / гайвань)", "✓"],
+          ["Две керамические пиалы", "✓"],
+          ["8 видов элитного чая", "✓"],
+          ["Подарочная упаковка + открытка", "✓"]
+        ]
+      },
+      thermos: {
+        img: "images/set2-thermos.png",
+        list: [
+          ["Портативный термос", "✓"],
+          ["Две походные пиалы", "✓"],
+          ["8 видов элитного чая", "✓"],
+          ["Подарочная упаковка + открытка", "✓"]
+        ]
+      }
+    };
+
+    function setVariant(key) {
+      const data = set2Data[key];
+      if (!data) return;
+      document.getElementById("set2-img").src = data.img;
+      const list = document.getElementById("set2-list");
+      list.innerHTML = data.list.map(function(pair) {
+        if (pair[0] === "8 видов элитного чая") {
+          return '<li><button class="tea-details-trigger" type="button" onclick="openTeaDetails(\'eight\')" aria-haspopup="dialog"><span>8 видов элитного чая</span><span>Состав и вес ↗</span></button></li>';
+        }
+        return "<li><span>" + pair[0] + "</span><span>" + pair[1] + "</span></li>";
+      }).join("");
+      document.querySelectorAll(".variant-btn").forEach(function(btn) {
+        btn.classList.toggle("active", btn.dataset.variant === key);
+      });
+      const select = document.getElementById("set");
+      if (select) select.value = "set2-" + key;
+    }
+
+    function selectSet(which) {
+      const select = document.getElementById("set");
+      if (!select) return;
+      if (which === "set1") {
+        select.value = "set1";
+      } else {
+        const active = document.querySelector(".variant-btn.active");
+        const v = active ? active.dataset.variant : "gaiwan";
+        select.value = "set2-" + v;
+      }
+      document.getElementById("order").scrollIntoView({ behavior: "smooth", block: "start" });
+      document.getElementById("name").focus({ preventScroll: true });
+    }
+
+    async function submitOrder(e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const contact = document.getElementById("contact").value.trim();
+      const quantity = Number(document.getElementById("qty").value);
+      const set = document.getElementById("set").value;
+      const note = document.getElementById("note").value.trim();
+      const button = document.querySelector('#order-form button[type="submit"]');
+      const box = document.getElementById("form-success");
+      button.disabled = true;
+      button.textContent = "Отправляем…";
+      try {
+        const response = await fetch("/api/orders", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ name: name, contact: contact, quantity: quantity, set: set, note: note, referralCode: referralCode, consent: document.getElementById("consent").checked })
+        });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || "Не удалось отправить заявку. Попробуйте ещё раз.");
+        box.textContent = "Заявка №" + data.orderId + " принята и сохранена. Мы свяжемся с вами по указанному контакту." +
+          (referralCode ? " Рекомендация учтена." : "");
+        box.classList.add("visible");
+        document.getElementById("order-form").reset();
+      } catch (error) {
+        box.textContent = error.message || "Ошибка отправки. Проверьте подключение и попробуйте ещё раз.";
+        box.classList.add("visible");
+      } finally {
+        button.disabled = false;
+        button.textContent = "Отправить заявку";
+      }
+      return false;
+    }
+  </script>
+</body>
+</html>

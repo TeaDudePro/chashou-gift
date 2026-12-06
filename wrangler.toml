@@ -1,0 +1,7 @@
+name = "chashou-gift"
+compatibility_date = "2026-12-05"
+pages_build_output_dir = "./public"
+
+# D1 binding DB добавьте в Cloudflare Dashboard:
+# Workers & Pages -> ваш Pages-проект -> Settings -> Functions -> D1 database bindings.
+# Не оставляйте фиктивный database_id: он приведёт к ошибке конфигурации.
